@@ -31,7 +31,7 @@
     "moment": "^2.27.0",
     "multer": "^1.4.2",
     "papaparse": "^5.3.0",
-    "pg": "^8.3.3",
+    "pg": "^8.23.1",
     "serverless-http": "^2.5.0",
     "sha.js": "^2.4.11",
     "source-map-support": "^0.5.19",
